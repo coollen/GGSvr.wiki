@@ -1,1 +1,1 @@
-Welcome to the GGSvr wiki!
+这个家伙很懒,什么都没有留下.
