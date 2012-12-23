@@ -48,4 +48,4 @@
   测试程序,目前有个测试客户端.
   
 # 三 示例代码:最简单的oche服务器
-详见test/oche.py
+详见test/oche.py: https://github.com/coollen/GGSvr/blob/master/test/oche.py
